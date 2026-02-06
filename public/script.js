@@ -10,7 +10,7 @@ const clearChatBtn = document.querySelector(".delete-chat-button");
 const themeBtn = document.querySelector(".theme-toggle-button");
 
 let isResponseGenerating = false;
-const API_URL = "/chat";
+const API_URL = "/api/chat";
 
 // ===============================
 // create message div
