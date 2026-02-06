@@ -23,7 +23,7 @@ const createMessageElement = (html, className) => {
 };
 
 // ===============================
-// format AI response (code + line breaks)
+// format AI response (code ++ line breaks)
 // ===============================
 const formatResponse = (text) => {
   return text
